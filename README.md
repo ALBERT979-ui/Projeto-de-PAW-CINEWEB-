@@ -1,36 +1,36 @@
-# 🎬 CINEWEB
+#  CINEWEB
 
-Uma aplicação web desenvolvida em **Python e Flask** para explorar um catálogo de filmes, visualizar informações sobre diferentes títulos e salvar filmes em uma lista personalizada.
+Uma aplicação web desenvolvida em Python e Flask para explorar um catálogo de filmes, visualizar informações sobre diferentes títulos e salvar filmes em uma lista personalizada.
 
-O projeto foi desenvolvido como atividade da disciplina de **Programação de Aplicações Web (PAW)**, com foco na prática de desenvolvimento web utilizando Flask, HTML, CSS e manipulação de dados em JSON.
+O projeto foi desenvolvido como atividade da disciplina de Programação de Aplicações Web (PAW), com foco na prática de desenvolvimento web utilizando Flask, HTML, CSS e manipulação de dados em JSON.
 
 ---
 
-## 📌 Sobre o projeto
+##  Sobre o projeto
 
-O **CINEWEB** é uma plataforma de filmes que permite ao usuário navegar por um catálogo com diversos títulos, visualizar informações como **nome, ano, categoria, avaliação e sinopse**, além de salvar filmes para consultar posteriormente.
+O CINEWEB é uma plataforma de filmes que permite ao usuário navegar por um catálogo com diversos títulos, visualizar informações como nome, ano, categoria, avaliação e sinopse, além de salvar filmes para consultar posteriormente.
 
 A aplicação possui uma interface com tema escuro e utiliza um layout baseado em cards para apresentar os filmes.
 
 ---
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-* 🏠 Página inicial com apresentação da aplicação
-* 🎬 Catálogo de filmes
-* 🔎 Visualização das informações dos filmes
-* ⭐ Avaliação dos filmes
-* 🎭 Categorias de filmes
-* 📖 Sinopse dos títulos
-* 💾 Salvar filmes em uma lista pessoal
-* 📋 Visualizar filmes salvos
-* 🗑️ Remover filmes da lista de salvos
-* ⚠️ Avisos quando um filme já está salvo
-* 📱 Layout responsivo para diferentes tamanhos de tela
+*  Página inicial com apresentação da aplicação
+*  Catálogo de filmes
+*  Visualização das informações dos filmes
+*  Avaliação dos filmes
+*  Categorias de filmes
+*  Sinopse dos títulos
+*  Salvar filmes em uma lista pessoal
+*  Visualizar filmes salvos
+*  Remover filmes da lista de salvos
+*  Avisos quando um filme já está salvo
+*  Layout responsivo para diferentes tamanhos de tela
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 ### Backend
 
@@ -49,7 +49,7 @@ A aplicação possui uma interface com tema escuro e utiliza um layout baseado e
 
 ---
 
-## 📂 Estrutura do projeto
+##  Estrutura do projeto
 
 ```text
 Projeto-de-PAW-CINEWEB-/
@@ -84,7 +84,7 @@ Arquivo responsável pela estilização e identidade visual do CINEWEB.
 
 ---
 
-## 🚀 Como executar o projeto
+##  Como executar o projeto
 
 ### 1. Clone o repositório
 
@@ -122,23 +122,23 @@ http://127.0.0.1:5000
 
 ---
 
-## 🖥️ Páginas da aplicação
+##  Páginas da aplicação
 
-### 🏠 Home
+###  Home
 
 Página inicial do CINEWEB, responsável pela apresentação da plataforma.
 
-### 🎬 Filmes
+###  Filmes
 
 Exibe o catálogo de filmes disponíveis, apresentando informações como título, ano, categoria, avaliação e sinopse.
 
-### 💾 Guardados
+###  Guardados
 
 Página onde ficam armazenados os filmes que o usuário decidiu guardar.
 
 ---
 
-## 💡 Funcionamento
+##  Funcionamento
 
 O catálogo de filmes é definido na aplicação Flask. Quando o usuário salva um filme, os dados são registrados no arquivo `database/dados.json`.
 
@@ -146,17 +146,17 @@ A aplicação verifica se o filme já está salvo antes de adicioná-lo novament
 
 ---
 
-## 🎨 Interface
+##  Interface
 
-O CINEWEB utiliza uma interface com **tema escuro**, destacando elementos importantes com tons de azul.
+O CINEWEB utiliza uma interface com tema escuro, destacando elementos importantes com tons de azul.
 
 A estilização utiliza as fontes **Bebas Neue** para títulos e **Montserrat** para textos, criando uma identidade visual inspirada em plataformas de entretenimento.
 
 ---
 
-## 📚 Objetivo acadêmico
+##  Objetivo acadêmico
 
-O projeto foi desenvolvido com o objetivo de colocar em prática conceitos de **desenvolvimento de aplicações web**, trabalhando com:
+O projeto foi desenvolvido com o objetivo de colocar em prática conceitos de desenvolvimento de aplicações web, trabalhando com:
 
 * Desenvolvimento de aplicações utilizando Flask;
 * Criação de rotas;
@@ -169,14 +169,14 @@ O projeto foi desenvolvido com o objetivo de colocar em prática conceitos de **
 
 ---
 
-## 👨‍💻 Autor
+##  Autor
 
-**ALBERT979-ui**
+ALBERT979-ui - (Gabriel Alves Trigueiro)
 
-Projeto desenvolvido para a disciplina de **Programação de Aplicações Web (PAW)**.
+Projeto desenvolvido para a disciplina de Programação de Aplicações Web (PAW).
 
 ---
 
-## 📄 Licença
+##  Licença
 
-Este projeto foi desenvolvido para fins acadêmicos.
+Este projeto foi desenvolvido para fins acadêmicos por um aluno do curso de Informática para Internet no Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte.

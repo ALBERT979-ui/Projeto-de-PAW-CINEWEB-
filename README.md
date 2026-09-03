@@ -4,7 +4,6 @@ Uma aplicação web desenvolvida em Python e Flask para explorar um catálogo de
 
 O projeto foi desenvolvido como atividade da disciplina de Programação de Aplicações Web (PAW), com foco na prática de desenvolvimento web utilizando Flask, HTML, CSS e manipulação de dados em JSON.
 
----
 
 ##  Sobre o projeto
 
@@ -12,7 +11,6 @@ O CINEWEB é uma plataforma de filmes que permite ao usuário navegar por um cat
 
 A aplicação possui uma interface com tema escuro e utiliza um layout baseado em cards para apresentar os filmes.
 
----
 
 ##  Funcionalidades
 
@@ -28,7 +26,6 @@ A aplicação possui uma interface com tema escuro e utiliza um layout baseado e
 *  Avisos quando um filme já está salvo
 *  Layout responsivo para diferentes tamanhos de tela
 
----
 
 ##  Tecnologias utilizadas
 
@@ -47,7 +44,6 @@ A aplicação possui uma interface com tema escuro e utiliza um layout baseado e
 
 * **JSON**
 
----
 
 ##  Estrutura do projeto
 
@@ -82,7 +78,6 @@ Contém os templates HTML utilizados pelas páginas da aplicação.
 **`static/style.css`**
 Arquivo responsável pela estilização e identidade visual do CINEWEB.
 
----
 
 ##  Como executar o projeto
 
@@ -120,7 +115,6 @@ Depois de iniciar o servidor, acesse:
 http://127.0.0.1:5000
 ```
 
----
 
 ##  Páginas da aplicação
 
@@ -136,7 +130,6 @@ Exibe o catálogo de filmes disponíveis, apresentando informações como títul
 
 Página onde ficam armazenados os filmes que o usuário decidiu guardar.
 
----
 
 ##  Funcionamento
 
@@ -144,7 +137,6 @@ O catálogo de filmes é definido na aplicação Flask. Quando o usuário salva 
 
 A aplicação verifica se o filme já está salvo antes de adicioná-lo novamente. Também é possível remover filmes da lista posteriormente.
 
----
 
 ##  Interface
 
@@ -152,7 +144,6 @@ O CINEWEB utiliza uma interface com tema escuro, destacando elementos importante
 
 A estilização utiliza as fontes **Bebas Neue** para títulos e **Montserrat** para textos, criando uma identidade visual inspirada em plataformas de entretenimento.
 
----
 
 ##  Objetivo acadêmico
 
@@ -167,7 +158,6 @@ O projeto foi desenvolvido com o objetivo de colocar em prática conceitos de de
 * Organização de uma aplicação web;
 * Interação entre frontend e backend.
 
----
 
 ##  Autor
 
@@ -175,7 +165,6 @@ ALBERT979-ui - (Gabriel Alves Trigueiro)
 
 Projeto desenvolvido para a disciplina de Programação de Aplicações Web (PAW).
 
----
 
 ##  Licença
 
